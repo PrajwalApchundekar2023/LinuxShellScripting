@@ -1,0 +1,43 @@
+Problem 3 : Looping with Numbers
+
+Use a for loop to display the natural numbers from  to .
+
+Input Format
+
+There is no input
+
+Output Format
+
+1
+2
+3
+4
+5
+.
+.
+.
+.
+.
+50
+
+
+________________________________________________________________________________________________________________________________
+
+
+Code : 
+
+a=1
+while [ $a -lt 51 ] 
+do
+ echo $a
+ a=`expr $a + 1`
+done
+
+
+
+
+
+
+
+
+
